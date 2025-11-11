@@ -1,0 +1,216 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>About Us</title>
+<link href="mystyle.css" rel="stylesheet" type="text/css"/>
+<link href="menupagestyle.css" rel="stylesheet" type="text/css"/>
+
+<style>
+    .center {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px;
+        text-align: center;
+        position: relative;/* 页面框 */
+    }
+
+    h1 {
+       font-size: 36px;
+       color: #ff007f; /* pink color */
+    }
+    .center p{
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+    .video-section {
+        margin-bottom: 20px;
+        position: relative;
+        width: 100%;
+        height: 400px;/* video size */
+    }
+    .video {
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        object-fit: cover; /* fill video */
+    }
+    .about-us-section {
+        display: flex;
+        align-items: stretch;
+        margin-bottom: 20px;
+        overflow: hidden; /* Hide overflowing content */
+        position: relative; /* Required for absolute positioning */
+    }
+    .about-us-text {
+        font-size: 15px;
+        flex: 1; /* Occupy remaining space */
+        text-align: left;
+        padding: 20px;
+        background-color: #ffe0eb; 
+        border-radius: 10px;
+        cursor: pointer; /* Make the text clickable */
+        overflow-x: auto; /* Allow horizontal scrolling if needed */
+        height: 300px; /* Set height to match map */
+    }
+
+    .logo-section {
+        display: flex;
+        align-items: center;
+    }
+    .logo-details {
+        font-size: 15px;
+        width: 150%;
+        text-align: left;
+        background-color: #ffe0eb;
+        padding: 75px;
+        border-radius: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+  <header>
+
+    <div class="header-top">
+      
+      <div class="header-social">
+          <span>FOLLOW US : </span>
+          <a href="#" class="social-link">
+          <ion-icon name="logo-facebook"></ion-icon>
+          </a>
+  
+          <a href="https://x.com/prettynyu42?t=665uheIIWHHJhLCSfRUAoA&s=09" class="social-link">
+          <ion-icon name="logo-twitter"></ion-icon>
+          </a>
+  
+          <a href="https://www.instagram.com/sweet.bakery2024?igsh=MTBkN2RjcTNwcDA2YQ==" class="social-link">
+          <ion-icon name="logo-instagram"></ion-icon>
+          </a>
+       </div>
+  
+       <div class="promo" style="color: white;">
+        <span>Use code <b>NEW USER</b> for 20% off</span>
+       </div>
+   
+      <div class="header-call">
+        <span>TEL: +6011 - 2345 6789</span>
+      </div>
+  
+    </div>
+  
+    <div class="header-main">
+  
+      <a href="index.html" class="header-logo">
+        <img src="jpg/logo.jpg" alt="logo" width="110px" height="110px" style="margin-left: 5px"/> 
+        <span>SweetBakery</span>
+        </a>
+  
+        <div class="header-search-container">
+          <form id="searchForm" action="menu.html" method="get">
+            <input type="search" name="search" placeholder="Enter dessert name...">
+            <button type="submit"><ion-icon name="search-outline"></ion-icon></button>
+          </form>
+        </div>
+  
+    </div>
+  
+    <div class="header-menu">
+  
+        <a href="index.html" class="active">HOME</a>
+        <div class="menu-item">
+          <a href="menu.html">MENU<ion-icon name="caret-down-outline"></ion-icon></a>
+          <div class="category-links">
+            <a href="cake.html">Cakes</a>
+            <a href="cookies.html">Cookies</a>
+            <a href="pie.html">Pies</a>
+            <a href="waffle.html">Waffles</a>
+            <a href="danish.html">Danish</a>
+          </div>
+        </div>
+        <a href="AboutUs.html">ABOUT US</a>
+        <a href="contactus.html">CONTACT US</a>
+        <a href="FAQ.html">FAQ</a>
+  
+    </div>
+    
+  </header>
+
+<section class="center">
+
+    <div class="heading">
+      <h1>About Us</h1>
+    </div>
+
+        <!-- Video Section -->
+    <section class="video-section">
+      <video class="video" controls autoplay loop muted>
+      <source src="dessert advertisement.mp4" type="video/mp4">
+      </video>
+    </section>
+
+        <!-- About Us Section -->
+    <section class="about-us-section">
+        <div class="about-us-text" id="aboutUsText">
+                <h2>About Us</h2><br>
+                <p>Welcome to SweetBakery, where we turn every celebration into a sweet memory! Our journey began with a passion for baking and a commitment to spreading joy through delicious cakes.</p>
+                <p>At SweetBakery, we believe in using only the finest ingredients to create mouthwatering treats that captivate both the eyes and the taste buds. Whether you're celebrating a birthday, wedding, or any special occasion, our cakes are sure to leave a lasting impression.</p>
+                <p>Our team of talented bakers and decorators pour their hearts into every creation, ensuring that each cake is a masterpiece of flavor and design. From classic favorites to custom creations, we offer a wide range of options to suit every taste and style.</p>
+                <p>Thank you for choosing SweetBakery for your sweet moments. We look forward to making your celebrations unforgettable, one slice at a time!</p>
+            </div>
+            <div class="about-us-map">
+                <!-- Insert map here -->
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.481539664686!2d103.64035117586404!3d1.4832121572991213!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da735183386dcb%3A0x536036cefc2f22a6!2s13%2C%20Jalan%20Indah%2C%20Taman%20Bukit%20Indah%2C%2081200%20Johor%20Bahru%2C%20Johor!5e0!3m2!1szh-CN!2smy!4v1714892972572!5m2!1szh-CN!2smy" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+    </section>
+
+        <!-- Logo Section -->
+    <section class="logo-section">
+        <div class="logo-img">
+            <img src="jpg/logo.jpg" width="350" height="350" alt="SweetBakery Logo">
+        </div>
+        <div class="logo-details">
+            <h2>Contact Us</h2>
+            <br>Address: C-13 Jalan Indah, 81300，Johor Bahru, Johor</p>
+            <br>Phone1: +607 - 123 4567
+            <p>Phone2: +6011 - 2345 6789</p>
+            <p>Email: Sweetbakery@gmail.com</p>
+        </div>
+    </section>
+</section>
+
+<section class="footer">
+
+  <div class="footer-link">
+    <div class="link">
+      <h3>Quick Links</h3>
+      <a href="index.html" class="active"><ion-icon name="arrow-forward-outline"></ion-icon>HOME</a><br>
+      <a href="menu.html"><ion-icon name="arrow-forward-outline"></ion-icon>MENU</a><br>
+      <a href="AboutUs.html"><ion-icon name="arrow-forward-outline"></ion-icon>ABOUT US</a><br>
+      <a href="contactus.html"><ion-icon name="arrow-forward-outline"></ion-icon>CONTACT US</a><br>
+      <a href="FAQ.html"><ion-icon name="arrow-forward-outline"></ion-icon>FAQ</a>
+    </div>
+
+      <div class="link2">
+        <h3>Extra Links</h3>
+        <a href="tnc.html" class="active"><ion-icon name="arrow-forward-outline"></ion-icon>Terms and Condition</a><br>
+      </div>
+
+    <div class="link3">
+      <h3>Follow Us</h3>
+        <a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon>Facebook</a><br>
+        <a href="https://www.instagram.com/sweet.bakery2024?igsh=MTBkN2RjcTNwcDA2YQ==" class="social-link"><ion-icon name="logo-instagram"></ion-icon>Instagram</a><br>
+        <a href="https://x.com/prettynyu42?t=665uheIIWHHJhLCSfRUAoA&s=09" class="social-link"><ion-icon name="logo-twitter"></ion-icon>Twitter</a>
+    </div>
+  </div>
+
+</section>
+
+<section class="footer-credit">
+  <p>© 2024 Ong Hui Min, Tee Li Qing, Yong Ting Ting & Yuthikkaa A/P Velavan. All rights reserved.</p>
+</section>
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

@@ -1,0 +1,400 @@
+:root{
+  --pink: #FFBFCF;
+  --black: #192a56;
+}
+
+::selection{
+  background: var(--pink);
+  color: #fff;
+}
+
+*{
+  font-family: 'Poppins', sans-serif;
+  margin: 0; padding: 0;
+  box-sizing: border-box;
+  outline: none; border: none;
+  text-decoration: none;
+  transition: all .2s linear;
+}
+
+html{
+  font-size: 70%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
+  overflow-x: hidden;
+}
+
+.header-top,
+.header-main{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-top{
+  padding: 1rem 7%;
+  background:var(--pink);
+  border-bottom: .1rem solid rgba(255,255,255,.2);
+}
+
+.header-main{
+  padding: 2rem 7%;
+  border-bottom: .1rem solid rgba(255,255,255,.2);
+}
+
+.header-menu{
+  text-align: center;
+  padding: 15px 7%;
+  box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+  position: relative;
+  z-index: 10000;
+  width: 100%;
+  background: white;
+}
+
+.header-top span{
+  font-weight: lighter;
+  color: #fff;
+  font size: 1.7rem;
+}
+
+.header-top a{
+  padding: 0 .7rem;
+  color: #fff;
+  font size: 2rem;
+}
+
+.header-top a:hover{
+  color: green;
+}
+
+.header-main span{
+  font-weight: bold;
+  font-size: 20px;
+  color: black;
+  position: absolute;
+  top: 74px;
+  left: 190px;
+}
+
+.header-search-container{
+  display: flex;
+  width: 900px;
+  height: 50px;
+  line-height: 50px;
+}
+
+.header-search-container input{
+  flex: 2;
+  height: 40px;
+  line-height: 50px;
+  border: 1px solid grey;
+  box-sizing: border-box;
+  border-top-left-radius: 25px;
+  border-bottom-left-radius: 25px;
+  padding: 0 20px;
+  transition: all .3s;
+}
+
+.header-search-container button{
+  height: 40px;
+  line-height: 50px;
+  padding: 0 20px;
+  border: 1px solid grey;
+  cursor: pointer;
+  box-sizing: border-box;
+  background-color: pink;
+  border-top-right-radius: 25px;
+  border-bottom-right-radius: 25px;
+}
+
+.header-search-container input:focus{
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+  position: relative;
+  z-index: 10000;
+}
+
+.header-search-container ion-icon:hover{
+  color: green;
+}
+
+.header-menu a{
+  color: #666;
+  font-size: 15px;
+  border-radius: .5rem;
+  padding: 8px 40px;
+}
+
+.header-menu a.active,
+.header-menu a:hover{
+  color: green;
+  background: pink;
+}
+
+.home{
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  background:url("jpg/cake.jpeg") no-repeat;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+} 
+  
+.welcome{
+  position: absolute;
+  top: 400px;
+  left: 210px;
+  font-size: 80px;
+  color: #333;
+}
+
+.to{
+  position: absolute;
+  top: 475px;
+  left: 330px;
+  font-size: 40px;
+  color: #333;
+}
+
+.sweetbakery
+{
+  position: absolute;
+  top: 510px;
+  left: 140px;
+  font-size: 80px;
+}
+
+.ordernow{
+  border: none;
+  border-radius: 30px;
+  background: pink;
+  padding: 10px 25px;
+  margin: 4px 2px;
+  cursor: pointer;
+  font-size: 20px;
+  position: absolute;
+  top: 605px;
+  left: 305px;
+  color: black;
+}
+
+.ordernow:hover,
+.ordernow-btn:hover{
+  background: #333;
+  color: #fff;
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+}
+
+.popular{
+  text-align: center;
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 60px;
+  box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+}
+
+.sub-heading{
+  color: pink;
+  font-size: 15px;
+}
+
+.heading{
+  font-size: 35px;
+  padding-bottom: 30px;
+}
+
+.ordernow-btn{
+  margin-top: 5px;
+  display: inline-block;
+  font-size: 15px;
+  color: #fff;
+  background: pink;
+  border-radius: 20px;
+  cursor: pointer;
+  padding: 5px 15px;
+}
+
+.popular .popular-box{
+  display: grid;
+  justify-content: center;
+  align-content: center;
+  grid-template-columns: 320px 320px 320px;
+  gap: 70px;
+}
+
+.popular .popular-box .box{
+  background: #fff;
+  border-radius: .5rem;
+  border: .1rem solid rgba(0,0,0,.2);
+  box-shadow: 0.5rem 1rem rgba(0,0,0,.1);
+  overflow: hidden;
+  padding-bottom: 8px;
+}
+
+.popular .popular-box .box h3{
+  padding-top: 5px;
+  color: black;
+  font-size: 18px;
+}
+
+.popular .popular-box .box p{
+  padding-top: 5px;
+}
+
+.category{
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-right: 50px;
+  padding-left: 50px;
+  box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+  background: pink;
+}
+
+.category h1{
+  padding-bottom: 8px;
+  border-bottom: 2px solid black;
+  margin-bottom: 20px;
+}
+
+.category .category-box{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+}
+
+.btn{
+  margin-top: 5px;
+  display: inline-block;
+  font-size: 20px;
+  color: #fff;
+  background: #333;
+  cursor: pointer;
+  padding: 5px 15px;
+}
+
+.about{
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-right: 50px;
+  padding-left: 50px;
+  box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+}
+
+.about .row{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.about .row .image{
+  flex: 1 1 350px;
+}
+
+.about .row .image img{
+  width: 100%;
+}
+
+.about .row .content{
+  flex: 1 1 45rem;
+}
+
+.exploremore{
+  margin-top: 5px;
+  display: inline-block;
+  font-size: 20px;
+  color: #fff;
+  background: pink;
+  cursor: pointer;
+  padding: 5px 15px;
+  padding-right: 50px;
+  padding-left: 50px;
+}
+
+.about .content h3{
+  color: pink;
+  font-size: 70px;
+  padding: 10px;
+}
+
+.about .content p{
+  font-size: 15px;
+  padding: 5px;
+  line-height: 2;
+  margin-bottom: 5px;
+}
+
+.contactus{
+  padding-top: 70px;
+  padding-bottom: 70px;
+  padding-right: 60px;
+  padding-left: 60px;
+  box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+  text-align: center;
+}
+
+.contact-box{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 80px;
+}
+
+.box .icon{
+  font-size: 30px;
+  color: black
+}
+
+.contact-box .box{
+  padding-top: 15px;
+  background: pink;
+  border: .1rem solid rgba(0,0,0,.2);
+  box-shadow: 0.5rem 1rem rgba(0,0,0,.1);
+  overflow: hidden;
+  padding-bottom: 8px;
+}
+
+.contact-box .box h3{
+  padding-top: 7px;
+  color: black;
+  font-size: 18px;
+}
+
+.contact-box .box p{
+  padding-top: 5px;
+}
+
+.footer{
+  background: pink;
+  padding-top: 70px;
+  padding-bottom: 70px;
+  padding-right: 80px;
+  padding-left: 80px;
+}
+
+.footer .footer-link{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 80px;
+}
+
+.footer .footer-link .link{
+  color: #fff;
+  transition: .2s linear;
+}
+
+.footer .footer-link .link a{
+  color: #fff
+  font-size: 20px;
+  padding-bottom: 10px;
+  display: block;
+}
+
+.footer .footer-link .link a:hover{
+  padding-right: 2rem;
+}
+
+.footer .footer-link .link a i{
+  color: #fff
+  padding-right: 5px;
+}

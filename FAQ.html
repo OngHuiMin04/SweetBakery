@@ -1,0 +1,221 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>FAQ</title>
+<link href="mystyle.css" rel="stylesheet" type="text/css"/>
+<link href="menupagestyle.css" rel="stylesheet" type="text/css"/>
+
+<style>
+    .center {
+        max-width: 1000px;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1, h2 {
+        font-size: 26px;
+        text-align: center;
+        background-color: #ff85a2;
+        padding: 15px;
+        border-radius: 8px;
+        color: #fff;
+    }
+
+    .question {
+        margin-bottom: 15px;
+        border: 2px solid #ff85a2; 
+        border-radius: 8px;
+    }
+
+    .question h3 {
+        font-size: 16px;
+        margin: 0;
+        cursor: pointer;
+        color: #333;
+        padding: 10px;
+        background-color: #fbc4d1; 
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+    }
+
+    .answer {
+        font-size: 16px;
+        display: none;
+        margin-top: 10px;
+        padding-left: 20px;
+        border-left: 3px solid #ff85a2; 
+    }
+
+    .answer.active {
+        display: block;
+    }
+</style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="header-top">
+          
+          <div class="header-social">
+              <span>FOLLOW US : </span>
+              <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+              </a>
+      
+              <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+              </a>
+      
+              <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+              </a>
+           </div>
+
+           <div class="promo" style="color: white;">
+            <span>Use code <b>NEW USER</b> for 20% off</span>
+        </div>
+       
+          <div class="header-call">
+            <span>TEL: +6011 - 2345 6789</span>
+          </div>
+      
+        </div>
+      
+        <div class="header-main">
+      
+            <a href="index.html" class="header-logo">
+                <img src="jpg/logo.jpg" alt="logo" width="110px" height="110px" style="margin-left: 5px"/> 
+                <span>SweetBakery</span>
+                </a>
+      
+            <div class="header-search-container">
+                <form id="searchForm" action="menu.html" method="get">
+                    <input type="search" name="search" placeholder="Enter dessert name...">
+                    <button type="submit"><ion-icon name="search-outline"></ion-icon></button>
+                </form>
+            </div>
+      
+        </div>
+      
+        <div class="header-menu">
+            <a href="index.html">HOME</a>
+            <div class="menu-item">
+              <a href="menu.html">MENU<ion-icon name="caret-down-outline"></ion-icon></a>
+              <div class="category-links">
+                <a href="cake.html">Cakes</a>
+                <a href="cookies.html">Cookies</a>
+                <a href="pie.html">Pies</a>
+                <a href="waffle.html">Waffles</a>
+                <a href="danish.html">Danish</a>
+              </div>
+            </div>
+            <a href="AboutUs.html">ABOUT US</a>
+            <a href="contactus.html">CONTACT US</a>
+            <a href="FAQ.html" class="active">FAQ</a>
+        </div>
+        
+      </header>
+
+    <section class="center">
+
+        <div class="heading">
+        <h1>Frequently Asked Questions</h1>
+        </div>
+
+        <div class="question">
+            <h3>Do you offer delivery?</h3>
+            <div class="answer">
+                <p>Yes, we offer delivery within a certain radius from our store location. Delivery charges may apply depending on the distance.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Can I customize my cake?</h3>
+            <div class="answer">
+                <p>Absolutely! We love custom orders. Just let us know your preferences regarding flavor, design, and any special decorations, and we'll make it happen.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Do you offer vegan/gluten-free options?</h3>
+            <div class="answer">
+                <p>Yes, we have a variety of vegan and gluten-free options available. Please inquire about our special dietary options when placing your order.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>How far in advance should I place my order?</h3>
+            <div class="answer">
+                <p>It's best to place your order at least 48 hours in advance to ensure we have enough time to prepare your cake to perfection. However, for custom orders or large events, we recommend placing your order as early as possible.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Can I cancel or modify my order?</h3>
+            <div class="answer">
+                <p>We understand that plans can change. Please contact us as soon as possible if you need to cancel or modify your order. Depending on the circumstances and timing, we'll do our best to accommodate your request.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Do you offer cake tasting?</h3>
+            <div class="answer">
+                <p>Yes, we offer cake tasting for wedding cake orders. Please contact us to schedule a tasting appointment.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+
+        <div class="footer-link">
+          <div class="link">
+            <h3>Quick Links</h3>
+            <a href="index.html" class="active"><ion-icon name="arrow-forward-outline"></ion-icon>HOME</a><br>
+            <a href="menu.html"><ion-icon name="arrow-forward-outline"></ion-icon>MENU</a><br>
+            <a href="AboutUs.html"><ion-icon name="arrow-forward-outline"></ion-icon>ABOUT US</a><br>
+            <a href="contactus.html"><ion-icon name="arrow-forward-outline"></ion-icon>CONTACT US</a><br>
+            <a href="FAQ.html"><ion-icon name="arrow-forward-outline"></ion-icon>FAQ</a>
+          </div>
+      
+            <div class="link2">
+              <h3>Extra Links</h3>
+              <a href="tnc.html" class="active"><ion-icon name="arrow-forward-outline"></ion-icon>Terms and Condition</a><br>
+            </div>
+      
+          <div class="link3">
+            <h3>Follow Us</h3>
+              <a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon>Facebook</a><br>
+              <a href="https://www.instagram.com/sweet.bakery2024?igsh=MTBkN2RjcTNwcDA2YQ==" class="social-link"><ion-icon name="logo-instagram"></ion-icon>Instagram</a><br>
+              <a href="https://x.com/prettynyu42?t=665uheIIWHHJhLCSfRUAoA&s=09" class="social-link"><ion-icon name="logo-twitter"></ion-icon>Twitter</a>
+          </div>
+        </div>
+      
+      </section>
+
+      <section class="footer-credit">
+        <p>© 2024 Ong Hui Min, Tee Li Qing, Yong Ting Ting & Yuthikkaa A/P Velavan. All rights reserved.</p>
+      </section>
+
+<script>
+    // JavaScript to toggle answer visibility
+    document.addEventListener('DOMContentLoaded', function() {
+        const questions = document.querySelectorAll('.question');
+
+        questions.forEach(function(question) {
+            question.addEventListener('click', function() {
+                this.querySelector('.answer').classList.toggle('active');
+            });
+        });
+    });
+</script>
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>

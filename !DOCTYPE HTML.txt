@@ -1,0 +1,249 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+  <link href="mystyle.css" rel="stylesheet" type="text/css"/>
+  <link href="contactstyle.css" rel="stylesheet" type="text/css"/>
+  <link href="menupagestyle.css" rel="stylesheet" type="text/css"/>
+	<title>Contact us</title>
+</head>
+<body>
+
+  <header>
+
+    <div class="header-top">
+      
+      <div class="header-social">
+          <span>FOLLOW US : </span>
+          <a href="#" class="social-link">
+          <ion-icon name="logo-facebook"></ion-icon>
+          </a>
+  
+          <a href="https://x.com/prettynyu42?t=665uheIIWHHJhLCSfRUAoA&s=09" class="social-link">
+          <ion-icon name="logo-twitter"></ion-icon>
+          </a>
+  
+          <a href="https://www.instagram.com/sweet.bakery2024?igsh=MTBkN2RjcTNwcDA2YQ==" class="social-link">
+          <ion-icon name="logo-instagram"></ion-icon>
+          </a>
+       </div>
+
+       <div class="promo" style="color: white;">
+        <span>Use code <b>NEW USER</b> for 20% off</span>
+       </div>
+   
+      <div class="header-call">
+        <span>TEL: +6011 - 2345 6789</span>
+      </div>
+  
+    </div>
+  
+    <div class="header-main">
+  
+      <a href="index.html" class="header-logo">
+        <img src="jpg/logo.jpg" alt="logo" width="110px" height="110px" style="margin-left: 5px"/> 
+        <span>SweetBakery</span>
+        </a>
+  
+        <div class="header-search-container">
+          <form id="searchForm" action="menu.html" method="get">
+            <input type="search" name="search" placeholder="Enter dessert name...">
+            <button type="submit"><ion-icon name="search-outline"></ion-icon></button>
+          </form>
+        </div>
+  
+    </div>
+  
+    <div class="header-menu">
+  
+        <a href="index.html">HOME</a>
+        <div class="menu-item">
+          <a href="menu.html">MENU<ion-icon name="caret-down-outline"></ion-icon></a>
+          <div class="category-links">
+            <a href="cake.html">Cakes</a>
+            <a href="cookies.html">Cookies</a>
+            <a href="pie.html">Pies</a>
+            <a href="waffle.html">Waffles</a>
+            <a href="danish.html">Danish</a>
+          </div>
+        </div>
+        <a href="AboutUs.html">ABOUT US</a>
+        <a href="contactus.html" class="active">CONTACT US</a>
+        <a href="FAQ.html">FAQ</a>
+  
+    </div>
+    
+  </header>
+
+
+	<section class="top">
+		<img src= "jpg/contact1.jpg" alt="logo" width="800px" style="margin-left: 5px"/>
+		<h1 style="font-size:36px;">💕Order from Us💕</h1>
+		<p style="color: palevioletred; font-size: 15px; margin-top: 10px;">
+		Please fill in the form below to contact us. If you want to purchase, please fill in with the delivery address and desserts you want to purchase from us. Thank you for choosing our store!
+		</p>
+	</section>
+
+	<!-- Contact form -->
+	<section class="contact-form">
+		<div class="form-container">
+			<h2>Contact / Order Form</h2>
+			<form id="fcf-form-id" class="fcf-form-class" method="POST" action="contact.php">
+
+				<label for="name">Name: </label>
+				<input type="text" id="name" name="name" required>
+
+				<label for="address">Delivery Address:</label>
+    				<textarea id="address" name="address" placeholder="Fill in to receive the treats at your doorstep!"></textarea><br>
+
+				<label for="email">Email: </label>
+				<input type="email" id="email" name="email" required>
+
+				<label for="phone">Phone: </label>
+				<input type="tel" id="phone" name="phone">
+
+ <label for="dessert_type">Dessert Type:</label>
+        <select id="dessert_type" name="dessert_type" required>
+            <option value="cakes">Cakes</option>
+            <option value="cookies">Cookies</option>
+            <option value="pies">Pies</option>
+            <option value="waffles">Waffles</option>
+            <option value="danish">Danish</option>
+        </select><br>
+
+        <label for="dessert_name">Dessert Name:</label>
+        <select id="dessert_name" name="dessert_name" required>
+            <!-- Options will be dynamically populated based on the selected dessert type -->
+        </select><br>
+
+
+	      
+<!-- Second Dropdown List (Initially Hidden) -->
+<select id="second-dropdown" class="hidden">
+ <label class="dessert-label" for="dessert">Dessert:</label>
+  <!-- Options for Cakes -->
+  <option value="Special Strawberry Whole Cake" class="cakes hidden">Special Strawberry Whole Cake</option>
+  <option value="Special Strawberry Chocolate Whole Cake" class="cakes hidden">Special Strawberry Chocolate Whole Cake</option>
+  <option value="Fruits Stage Cake" class="cakes hidden">Fruits Stage Cake</option>
+  <option value="Party Assorted Cakes" class="cakes hidden">Party Assorted Cakes</option>
+  <option value="Crispy Chocolate Whole Cake" class="cakes hidden">Crispy Chocolate Whole Cake</option>
+  <option value="Chocolate Fresh Cream Whole Cake" class="cakes hidden">Chocolate Fresh Cream Whole Cake</option>
+
+  <!-- Options for Cookies -->
+  <option value="Original Chocolate Chip Cookies" class="cookies hidden">Original Chocolate Chip Cookies</option>
+  <option value="Salted Caramel Chocolate Chip Cookies" class="cookies hidden">Salted Caramel Chocolate Chip Cookies</option>
+  <option value="Sea Salt Roasted Hazelnut Chocolate Chip Cookies" class="cookies hidden">Sea Salt Roasted Hazelnut Chocolate Chip Cookies</option>
+  <option value="Macadamia White Chocolate Chip Cookies" class="cookies hidden">Macadamia White Chocolate Chip Cookies</option>
+  <option value="Double Chocolate Chip Cookies" class="cookies hidden">Double Chocolate Chip Cookies</option>
+  <option value="Cranberries White Chocolate Chip Cookies" class="cookies hidden">Cranberries White Chocolate Chip Cookies</option>
+
+  <!-- Options for Pies -->
+  <option value="Apple Crumble Pie" class="pies hidden">Apple Crumble Pie</option>
+  <option value="Banoffee-Apple-Crumble Pie" class="pies hidden">Banoffee-Apple-Crumble Pie</option>
+  <option value="Mixed Berry, Apple & Custard Crumble Pie" class="pies hidden">Mixed Berry, Apple & Custard Crumble Pie</option>
+  <option value="Caramel Apple Pie" class="pies hidden">Caramel Apple Pie</option>
+  <option value="Apple, Berries & Custard Pasty Pie" class="pies hidden">Apple, Berries & Custard Pasty Pie</option>
+  <option value="Spiced Apple & Sultana Crumble Pie" class="pies hidden">Spiced Apple & Sultana Crumble Pie</option>
+
+  <!-- Options for Waffles -->
+  <option value="Mixed Fruits Waffle" class="waffles hidden">Mixed Fruits Waffle</option>
+  <option value="Biscoff D' Bomb Belgian Waffle Special" class="waffles hidden">Biscoff D' Bomb Belgian Waffle Special</option>
+  <option value="Nutella Almond Belgian Waffle Fantasy" class="waffles hidden">Nutella Almond Belgian Waffle Fantasy</option>
+  <option value="Charcoal Mix Waffle" class="waffles hidden">Charcoal Mix Waffle</option>
+  <option value="Peanut Spread Waffle" class="waffles hidden">Peanut Spread Waffle</option>
+  <option value="Chocolate Spread Waffle" class="waffles hidden">Chocolate Spread Waffle</option>
+
+  <!-- Options for Danish -->
+  <option value="Mixed Fruit Danish" class="danish hidden">Mixed Fruit Danish</option>
+  <option value="Strawberry Danish" class="danish hidden">Strawberry Danish</option>
+  <option value="Apple Crumble Danish" class="danish hidden">Apple Crumble Danish</option>
+  <option value="Mango Coconut Flakes Danish" class="danish hidden">Mango Coconut Flakes Danish</option>
+</select><br>
+
+
+
+    				<label for="quantity">Quantity:</label>
+    				<input type="number" id="quantity" name="quantity" placeholder="Fill in the quantity you want to purchase [optional]"><br>
+
+    				<label for="sugar_level">Sugar Level:</label>
+   	 				<select id="sugar_level" name="sugar_level">
+        				<option value="50%">50%</option>
+        				<option value="75%">75%</option>
+        				<option value="100%">100%</option>
+    				</select><br>
+
+				<label for="message">Additional Requests[optional]: </label>
+				<textarea id="message" name="message" rows="4" placeholder="Enter use code NEW USER for 10% off"></textarea>
+			
+		<p><strong style="font-weight: bold; font-size: 14px;">*By clicking 'send,' you acknowledge and agree to abide by the <a href="tnc.html">Terms and Conditions</a>.</strong></p><br><br>
+
+				<button type="submit" class="submit-button">SEND</button>
+		
+			</form>
+		</div>
+		 <div class="contact-image">
+<iframe src="https://giphy.com/embed/3oEjI9dX74ezjCHS7e" width="480" height="270" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/masterchef-chefs-home-cooks-masterchef-season-7-3oEjI9dX74ezjCHS7e"></a></p><br>
+        <iframe src="https://giphy.com/embed/WGZb7lB1H4AZJDH62h" width="480" height="270" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/cookies-chocolatechipcookies-nestletollhouse-WGZb7lB1H4AZJDH62h"></a></p>
+</section>
+   
+<section class="footer">
+
+  <div class="footer-link">
+    <div class="link">
+      <h3>Quick Links</h3>
+      <a href="index.html" class="active"><ion-icon name="arrow-forward-outline"></ion-icon>HOME</a><br>
+      <a href="menu.html"><ion-icon name="arrow-forward-outline"></ion-icon>MENU</a><br>
+      <a href="AboutUs.html"><ion-icon name="arrow-forward-outline"></ion-icon>ABOUT US</a><br>
+      <a href="contactus.html"><ion-icon name="arrow-forward-outline"></ion-icon>CONTACT US</a><br>
+      <a href="FAQ.html"><ion-icon name="arrow-forward-outline"></ion-icon>FAQ</a>
+    </div>
+
+      <div class="link2">
+        <h3>Extra Links</h3>
+        <a href="tnc.html" class="active"><ion-icon name="arrow-forward-outline"></ion-icon>Terms and Condition</a><br>
+      </div>
+
+    <div class="link3">
+      <h3>Follow Us</h3>
+        <a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon>Facebook</a><br>
+        <a href="https://www.instagram.com/sweet.bakery2024?igsh=MTBkN2RjcTNwcDA2YQ==" class="social-link"><ion-icon name="logo-instagram"></ion-icon>Instagram</a><br>
+        <a href="https://x.com/prettynyu42?t=665uheIIWHHJhLCSfRUAoA&s=09" class="social-link"><ion-icon name="logo-twitter"></ion-icon>Twitter</a>
+    </div>
+  </div>
+
+</section>
+
+<section class="footer-credit">
+  <p>© 2024 Ong Hui Min, Tee Li Qing, Yong Ting Ting & Yuthikkaa A/P Velavan. All rights reserved.</p>
+</section>
+
+<script>
+  document.getElementById('dessert_type').addEventListener('change', function() {
+    var dessertNameDropdown = document.getElementById('dessert_name');
+    var selectedValue = this.value;
+
+    // Hide all options initially
+    var allOptions = dessertNameDropdown.querySelectorAll('option');
+    allOptions.forEach(function(option) {
+        option.classList.add('hidden');
+    });
+
+    // Show options for the selected item
+    if (selectedValue !== 'none') {
+        dessertNameDropdown.classList.remove('hidden');
+        var selectedOptions = dessertNameDropdown.querySelectorAll('.' + selectedValue);
+        selectedOptions.forEach(function(option) {
+            option.classList.remove('hidden');
+        });
+    } else {
+        dessertNameDropdown.classList.add('hidden');
+    }
+});
+</script>
+
+
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>

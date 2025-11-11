@@ -1,0 +1,189 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: sans-serif;
+}
+
+html {
+  font-size: 70%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+  overflow-x: hidden;
+}
+
+.category-links {
+  display: none;
+  position: absolute;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  font-size: 15px; /* Set font size to 15px */
+}
+
+.menu-item:hover .category-links {
+  display: block;
+}
+
+.category-links a {
+  display: block;
+  padding: 10px 20px;
+  color: #192a56;
+  text-decoration: none;
+}
+
+.category-links a:hover {
+  background-color: #ffbfcf;
+}
+
+.container{
+  margin-top: 30px;
+  margin-bottom: 30px ;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.content-wrapper{
+  width: 20%;
+  margin-right: 40px;
+}
+
+.menu-sidebar {
+  float:left;
+  width: 100%;
+  height: 99%;
+  margin: 30px;
+  padding: 10px 15px;
+  background-color: #fff;
+  border-right: 2px solid #f0f0f0;
+  box-shadow: 2px 0px 5px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.menu-sidebar h3 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.menu-sidebar li:last-child {
+  border-bottom: none;
+}
+
+.menu-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 15px;
+}
+
+.menu-sidebar li {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.menu-sidebar li a{
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.menu-sidebar li a:hover {
+  background-color: #ffbfcf;
+  color: #192a56;
+}
+
+.AllProduct {
+  float: left;
+  width: 70%; 
+  margin: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+.AllProduct h1{
+  background: url("jpg/pinkbakery.jpg") no-repeat center center;
+  background-size: cover;
+  text-align: center;
+  font-size: 20px;
+  margin-left: 20px;
+  margin-right: 10px;
+  margin-bottom: 20px;
+  height: 60px;
+  padding: 20px;
+  color:#fff;
+}
+
+.AllProduct h2{
+  text-align: center;
+  font-size: 20px;
+  margin: 10px;
+  width: 100%;
+}
+
+.product {
+  display: inline-block;
+  width:31%;
+  margin-top: 30px;
+  margin: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 10px;
+  background: #fff;
+  text-align: center;
+  vertical-align: top;
+}
+
+.product img{
+  align-items: center;
+  width: 100%;
+}
+
+.product-list{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: left;
+  justify-content: flex-start
+}
+
+.product h3{
+  padding-top: 5px;
+  letter-spacing: 1px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #333;
+}
+
+.product h4{
+  padding: 3px 0px;
+  font-weight: 700;
+  color: #333;
+}
+
+.availability-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.availability-cell {
+  text-align: center;
+}
+
+.available {
+  background-color: green;
+  color: white;
+}
+
+.out-of-stock {
+  background-color: red;
+  color: white;
+}

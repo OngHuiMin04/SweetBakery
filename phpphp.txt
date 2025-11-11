@@ -1,0 +1,49 @@
+<?php
+// Database configuration
+$servername = "localhost"; // Change this to your database server name
+$username = "sweetbakery"; // Change this to your database username
+$password = "12345678"; // Change this to your database password
+$dbname = "sweetbakery"; // Change this to your database name
+
+// Create connection
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+// Check connection
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+// Check if the form is submitted
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    // Get the form fields
+    $name = $_POST['name'];
+    $address = $_POST['address'];
+    $email = $_POST['email'];
+    $phone = $_POST['phone'];
+    $dessertType = $_POST['dessert'];
+    $dessertName = $_POST['dessertname'];
+    $quantity = $_POST['quantity'];
+    $sugarLevel = $_POST['sugar_level'];
+    $message = $_POST['message'];
+
+    // Prepare and bind SQL statement
+    $stmt = $conn->prepare("INSERT INTO orders (name, address, email, phone, dessert_type, dessert_name, quantity, sugar_level, additional_requests) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)");
+    $stmt->bind_param("ssssssiss", $name, $address, $email, $phone, $dessertType, $dessertName, $quantity, $sugarLevel, $message);
+
+    // Execute the statement
+    if ($stmt->execute()) {
+        // Redirect to thank you page
+        header("Location: thankyou.html");
+        exit();
+    } else {
+        echo "Oops! Something went wrong. Please try again later.";
+    }
+
+    // Close statement
+    $stmt->close();
+}
+
+// Close connection
+$conn->close();
+?>
+

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link href="mystyle.css" rel="stylesheet" type="text/css"/>
+  <link href="menupagestyle.css" rel="stylesheet" type="text/css"/>
+<title>Product Detail Page</title>
+
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            display: flex;
+            align-items: center; /* Center vertically */
+        }
+        .product-image {
+            max-width: 300px;
+            height: auto;
+            margin-right: 20px;
+        }
+        .product-details {
+            flex: 1; /* Takes remaining space */
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+	    text-align:center;
+        }
+        .product-description {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .product-price {
+            font-size: 20px;
+            font-weight: bold;
+            color: green;
+        }
+   
+  .review {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+	    margin-left: 100px;
+	    margin-right: 100px;
+        }
+        .stars {
+            color: gold;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 16px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        .author {
+            color: #666;
+            font-style: italic;
+            margin-top: 10px;
+        }
+    div.gallery {
+  margin: 5px;
+  border: 1px solid #ccc;
+  float: left;
+  width: 180px;
+}
+
+div.gallery:hover {
+  border: 1px solid #777;
+}
+
+div.gallery img {
+  width: 180px;
+    height: 150px;
+}
+.gallerycontainer{
+margin-left: 480px;
+margin-bottom:250px;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-select {
+  background-color: pink;
+  font-weight: bold;
+  border-radius: 20px;
+  color: #333;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.dropdown-select:hover {
+  background-color: black;
+  color: white;
+}
+
+/* Styles for the dropdown options */
+.dropdown-options {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  border-radius: 5px;
+  z-index: 1;
+}
+
+.dropdown-options a {
+  color: #333;
+  padding: 10px 15px;
+  display: block;
+  text-decoration: none;
+}
+
+.dropdown-options a:hover {
+  background-color: #ddd;
+}
+
+.show {
+  display: block;
+}
+    </style>
+   </head>
+<body>
+  <header>
+
+    <div class="header-top">
+      
+      <div class="header-social">
+          <span>FOLLOW US : </span>
+          <a href="#" class="social-link">
+          <ion-icon name="logo-facebook"></ion-icon>
+          </a>
+  
+          <a href="https://x.com/prettynyu42?t=665uheIIWHHJhLCSfRUAoA&s=09" class="social-link">
+          <ion-icon name="logo-twitter"></ion-icon>
+          </a>
+  
+          <a href="https://www.instagram.com/sweet.bakery2024?igsh=MTBkN2RjcTNwcDA2YQ==" class="social-link">
+          <ion-icon name="logo-instagram"></ion-icon>
+          </a>
+       </div>
+
+       <div class="promo" style="color: white;">
+        <span>Use code <b>NEW USER</b> for 20% off</span>
+       </div>
+   
+      <div class="header-call">
+        <span>TEL: +6011 - 2345 6789</span>
+      </div>
+  
+    </div>
+  
+    <div class="header-main">
+  
+      <a href="index.html" class="header-logo">
+        <img src="jpg/logo.jpg" alt="logo" width="110px" height="110px" style="margin-left: 5px"/> 
+        <span>SweetBakery</span>
+        </a>
+  
+        <div class="header-search-container">
+          <form id="searchForm" action="menu.html" method="get">
+            <input type="search" name="search" placeholder="Enter dessert name...">
+            <button type="submit"><ion-icon name="search-outline"></ion-icon></button>
+          </form>
+        </div>
+  
+    </div>
+  
+    <div class="header-menu">
+  
+        <a href="index.html">HOME</a>
+        <div class="menu-item">
+          <a href="menu.html" class="active">MENU<ion-icon name="caret-down-outline"></ion-icon></a>
+          <div class="category-links">
+            <a href="cake.html">Cakes</a>
+            <a href="cookies.html">Cookies</a>
+            <a href="pie.html">Pies</a>
+            <a href="waffle.html">Waffles</a>
+            <a href="danish.html">Danish</a>
+          </div>
+        </div>
+        <a href="AboutUs.html">ABOUT US</a>
+        <a href="contactus.html">CONTACT US</a>
+        <a href="FAQ.html">FAQ</a>
+  
+    </div>
+    
+  </header>
+
+  <div class="container">
+        <img class="product-image" src="jpg/Apple, Berries & Custard Pasty.jpg" alt="Apple, Berries & Custard Pasty Pie">
+        <div class="product-details">
+            <h1>Apple, Berries & Custard Pasty Pie</h1>
+            <p class="product-description"><b>Product Ingredients:</b> Pie crust, apples, sugar, cinnamon, lemon juice, butter.</p>
+<i>May contain traces of gluten, tree nuts, peanuts, egg and dairy.</i><br><br>
+<div class="dropdown">
+  <button class="dropdown-select" onclick="toggleDropdown()">Contact us to delivery / pickup</button>
+  <div class="dropdown-options" id="myDropdown">
+    <a href="contactus.html">sugar level: 50%</a>
+    <a href="contactus.html">sugar level: 75%</a>
+    <a href="contactus.html">sugar level: 100%</a>
+  </div>
+</div>
+            <p class="product-price">MYR 5.00</p>
+          <p><span><img src="jpg/promo.png" alt="Offer Icon" style="vertical-align: middle; width: 30px; height: 30px;"> Use code <strong>NEWUSER</strong> for 20% off</span></p>
+<p><span><img src="jpg/truck.png" alt="Offer Icon" style="vertical-align: middle; width: 30px; height: 30px;"> Shipping within <strong>7 days</strong></span></p>
+
+        </div>
+    </div>
+
+<div class="gallerycontainer">
+<div class="gallery">
+  <a target="_blank" href="jpg/Apple, Berries & Custard Pasty2.jpg">
+    <img src="jpg/Apple, Berries & Custard Pasty2.jpg" width="600" height="400">
+  </a>
+  </div>
+
+<div class="gallery">
+  <a target="_blank" href="jpg/Apple, Berries & Custard Pasty.jpg">
+    <img src="jpg/Apple, Berries & Custard Pasty.jpg" alt="Forest" width="600" height="400">
+  </a>
+</div>
+
+<div class="gallery">
+  <a target="_blank" href="jpg/Apple, Berries & Custard Pasty3.jpg">
+    <img src="jpg/Apple, Berries & Custard Pasty3.jpg" width="600" height="400">
+  </a>
+ </div>
+</div>
+<div style="border-top: 1px solid black; width: 50%; margin: 0 auto;"></div>
+<br><br>
+  <h1>CUSTOMER REVIEWS</h1>
+
+    <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>Great product! Highly recommended.</p>
+        <p class="author">by John Doe</p>
+    </div>
+
+    <div class="review">
+        <div class="stars">★★★☆☆</div>
+        <p>Good product, but could be better.</p>
+        <p class="author">by Jane Smith</p>
+    </div>
+
+    <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>Excellent quality and fast shipping!</p>
+        <p class="author">by David Johnson</p>
+    </div>
+
+    <section class="footer">
+
+      <div class="footer-link">
+        <div class="link">
+          <h3>Quick Links</h3>
+          <a href="index.html" class="active"><ion-icon name="arrow-forward-outline"></ion-icon>HOME</a><br>
+          <a href="menu.html"><ion-icon name="arrow-forward-outline"></ion-icon>MENU</a><br>
+          <a href="AboutUs.html"><ion-icon name="arrow-forward-outline"></ion-icon>ABOUT US</a><br>
+          <a href="contactus.html"><ion-icon name="arrow-forward-outline"></ion-icon>CONTACT US</a><br>
+          <a href="FAQ.html"><ion-icon name="arrow-forward-outline"></ion-icon>FAQ</a>
+        </div>
+    
+          <div class="link2">
+            <h3>Extra Links</h3>
+            <a href="tnc.html" class="active"><ion-icon name="arrow-forward-outline"></ion-icon>Terms and Condition</a><br>
+          </div>
+    
+        <div class="link3">
+          <h3>Follow Us</h3>
+            <a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon>Facebook</a><br>
+            <a href="https://www.instagram.com/sweet.bakery2024?igsh=MTBkN2RjcTNwcDA2YQ==" class="social-link"><ion-icon name="logo-instagram"></ion-icon>Instagram</a><br>
+            <a href="https://x.com/prettynyu42?t=665uheIIWHHJhLCSfRUAoA&s=09" class="social-link"><ion-icon name="logo-twitter"></ion-icon>Twitter</a>
+        </div>
+      </div>
+    
+    </section>
+
+    <section class="footer-credit">
+      <p>© 2024 Ong Hui Min, Tee Li Qing, Yong Ting Ting & Yuthikkaa A/P Velavan. All rights reserved.</p>
+    </section>
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+<script>
+function toggleDropdown() {
+  var dropdown = document.getElementById("myDropdown");
+  dropdown.classList.toggle("show");
+}
+
+window.onclick = function(event) {
+  if (!event.target.matches('.dropdown-select')) {
+    var dropdowns = document.getElementsByClassName("dropdown-options");
+    for (var i = 0; i < dropdowns.length; i++) {
+      var openDropdown = dropdowns[i];
+      if (openDropdown.classList.contains('show')) {
+        openDropdown.classList.remove('show');
+      }
+    }
+  }
+}
+</script>
+</body>
+</html>
